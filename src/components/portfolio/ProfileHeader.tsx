@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import jennylynPortrait from "../../assets/jennylyn-portrait.jpg";
 import Icon from "./Icon";
 import { buttonBase, card, displayHeading } from "./styles";
@@ -58,10 +59,11 @@ export default function ProfileHeader() {
       </nav>
       <div className="relative flex items-center justify-center overflow-hidden border-r border-[color:var(--line)] bg-[#e8ecf3] p-7 after:absolute after:bottom-[-90px] after:right-[-60px] after:h-[170px] after:w-[170px] after:rotate-[-35deg] after:bg-blue after:content-[''] max-[850px]:p-[22px] max-[620px]:min-h-[260px] max-[620px]:border-b max-[620px]:border-r-0">
         <div className="relative z-[1] h-[205px] w-[205px] overflow-hidden border border-[rgba(7,28,61,0.2)] bg-blue shadow-[9px_9px_0_#cda260] max-[850px]:h-[160px] max-[850px]:w-[160px] max-[620px]:h-[205px] max-[620px]:w-[205px]">
-          <img
+          <Image
             className="h-full w-full object-cover [object-position:center_24%]"
             src={jennylynPortrait}
             alt="Jennylyn Rea Alvez"
+            preload
           />
         </div>
       </div>

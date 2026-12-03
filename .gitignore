@@ -1,11 +1,11 @@
 node_modules/
 .next/
+out/
 dist/
 build/
 .cache/
 .env*
-.vite/
-vite.config.*.timestamp-*
+.vercel/
 *.tsbuildinfo
 *-debug.log*
 logs/
