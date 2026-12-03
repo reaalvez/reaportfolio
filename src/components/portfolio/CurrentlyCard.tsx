@@ -1,11 +1,11 @@
 import Icon from "./Icon";
 import SectionLabel from "./SectionLabel";
-import { card } from "./styles";
+import { cardBase } from "./styles";
 
 export default function CurrentlyCard() {
   return (
     <aside
-      className={`${card} relative flex min-h-[345px] flex-col overflow-hidden bg-navy p-[30px] text-white max-[620px]:min-h-[330px] max-[620px]:px-5 max-[620px]:py-6`}
+      className={`${cardBase} relative flex min-h-[345px] flex-col overflow-hidden bg-navy p-[30px] text-white max-[620px]:min-h-[330px] max-[620px]:px-5 max-[620px]:py-6`}
     >
       <SectionLabel className="relative z-[2]" tone="gold">
         Currently

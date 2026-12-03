@@ -1,11 +1,11 @@
 import Icon from "./Icon";
 import SectionLabel from "./SectionLabel";
-import { buttonBase, card, displayHeading } from "./styles";
+import { buttonBase, cardBase, displayHeading } from "./styles";
 
 export default function ContactSection() {
   return (
     <section
-      className={`${card} relative col-span-full flex items-end justify-between bg-navy p-[42px] text-white max-[620px]:flex-col max-[620px]:items-start max-[620px]:px-5 max-[620px]:py-6`}
+      className={`${cardBase} relative col-span-full flex items-end justify-between bg-navy p-[42px] text-white max-[620px]:flex-col max-[620px]:items-start max-[620px]:px-5 max-[620px]:py-6`}
       id="contact"
     >
       <div>

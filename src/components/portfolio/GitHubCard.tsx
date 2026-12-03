@@ -1,11 +1,11 @@
 import Icon from "./Icon";
 import SectionLabel from "./SectionLabel";
-import { card, displayHeading } from "./styles";
+import { cardBase, displayHeading } from "./styles";
 
 export default function GitHubCard() {
   return (
     <aside
-      className={`${card} relative overflow-hidden bg-blue p-[30px] text-white max-[620px]:px-5 max-[620px]:py-6 after:absolute after:top-[-100px] after:right-[-100px] after:h-[240px] after:w-[240px] after:rounded-full after:border after:border-white/15 after:content-['']`}
+      className={`${cardBase} relative overflow-hidden bg-blue p-[30px] text-white max-[620px]:px-5 max-[620px]:py-6 after:absolute after:top-[-100px] after:right-[-100px] after:h-[240px] after:w-[240px] after:rounded-full after:border after:border-white/15 after:content-['']`}
     >
       <SectionLabel tone="gold">GitHub</SectionLabel>
       <div className="relative z-[1] text-gold">

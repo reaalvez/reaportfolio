@@ -1,5 +1,6 @@
-export const card =
-  "border border-[color:var(--line)] bg-white/[0.97] shadow-[0_7px_24px_rgba(7,28,61,0.045)]";
+export const cardBase = "border border-[color:var(--line)] shadow-[0_7px_24px_rgba(7,28,61,0.045)]";
+
+export const card = `${cardBase} bg-white/[0.97]`;
 
 export const sectionLabel = "mb-7 text-[8px] font-extrabold uppercase tracking-[0.17em]";
 
