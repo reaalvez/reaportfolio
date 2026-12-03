@@ -20,6 +20,6 @@ The development server uses the `PORT` environment variable when set, or port `3
 ## Deploying to Netlify
 
 Connect this repository to Netlify and deploy from the repository root. The included
-`netlify.toml` sets Node.js 22, runs `npm run build`, and uses `.next` as the build output.
-Netlify detects Next.js and applies its maintained OpenNext adapter automatically; no
-Netlify Next.js plugin dependency is needed.
+`netlify.toml` sets Node.js 22, runs `npm run build`, and publishes the static export from
+`out/`. The portfolio uses no request-time server features, so Netlify serves it as static
+files without a Next.js runtime adapter.
