@@ -6,9 +6,6 @@ export const metadata: Metadata = {
   title: "Jennylyn Rea Alvez | Full-Stack Developer",
   description:
     "Portfolio of Jennylyn Rea Alvez, an aspiring full-stack developer from Zambales, Philippines.",
-  icons: {
-    icon: "/favicon.png",
-  },
 };
 
 export const viewport: Viewport = {
